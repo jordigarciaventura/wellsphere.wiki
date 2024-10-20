@@ -1,4 +1,5 @@
--   Sprint 1
+-   [Home] (https://github.com/jordigarciaventura/wellsphere/wiki)
+-   [Sprint 1](https://github.com/jordigarciaventura/wellsphere/wiki/Sprint-1)
     -   [Planification](https://github.com/jordigarciaventura/wellsphere/wiki/Planification)
     -   [Use cases](https://github.com/jordigarciaventura/wellsphere/wiki/Use-cases)
     -   [Architecture](https://github.com/jordigarciaventura/wellsphere/wiki/Architecture)
