@@ -123,3 +123,6 @@ During **Sprint 1**, the team focused on establishing the essential foundation f
 
 Although Sprint 1 was relatively shorter, it was highly focused on delivering the essential components required for the functioning of the application.
 
+![image](https://github.com/user-attachments/assets/33f1570c-0077-4651-a537-5c51a3925ca5)
+
+Gantt Chart: https://github.com/users/jordigarciaventura/projects/3/views/4
