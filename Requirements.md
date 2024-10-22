@@ -1,9 +1,7 @@
 **Live app link**
 https://wellsphere.vercel.app/
 
-# **Requirements**
-
-### **Code Quality & Analysis**
+## **Code Quality & Analysis**
 
 -   **SonarQube Integration**:  
     Integrate **SonarQube** into the CI/CD pipeline to continuously analyze the codebase for quality, bugs, security vulnerabilities, and adherence to coding standards.
@@ -12,7 +10,7 @@ https://wellsphere.vercel.app/
         -   Enforce best practices.
         -   Detect and prevent potential code smells and vulnerabilities early in the development process.
 
-### **User Interface Design**
+## **User Interface Design**
 
 -   **Tutorial Page**:  
     Design a user-friendly tutorial page that introduces the app’s features and provides guidance on navigating the wellness dimensions.
@@ -33,7 +31,7 @@ https://wellsphere.vercel.app/
 -   **Login Page**:  
     Create a simple, secure login page for easy access to user accounts.
 
-### **Database Setup and Management**
+## **Database Setup and Management**
 
 -   **Production Database Setup**:  
     Configure a secure and scalable production database to handle user data and app functionality.
@@ -46,7 +44,7 @@ https://wellsphere.vercel.app/
 -   **Drizzle ORM Integration**:  
     Integrate **Drizzle ORM** for efficient database operations, ensuring type safety and leveraging modern features.
 
-### **Authentication and Authorization**
+## **Authentication and Authorization**
 
 -   **OAuth Integration**:  
     Implement OAuth for secure third-party logins, allowing users to sign in via external platforms such as GitHub or Google.
@@ -55,7 +53,7 @@ https://wellsphere.vercel.app/
 -   **GitHub Login**:  
     Enable users to authenticate using their GitHub accounts via **NextAuth**.
 
-### **Page Implementation**
+## **Page Implementation**
 
 -   **App Layout**:  
     Design and develop a consistent layout for all pages in the app.
@@ -80,7 +78,7 @@ https://wellsphere.vercel.app/
 -   **Chat Page**:  
     Implement a real-time chat feature for users to interact with the AI assistant.
 
-### **Theming & Localization**
+## **Theming & Localization**
 
 -   **Theme Picker**:  
     Enable dynamic switching between light and dark themes based on user preference.
@@ -89,24 +87,24 @@ https://wellsphere.vercel.app/
 -   **Material UI Integration**:  
     Incorporate **Material UI (MUI)** components into the app to enhance styling consistency and usability across the app.
 
-### **Routing and Navigation**
+## **Routing and Navigation**
 
 -   **Page Navigation**:  
     Implement seamless page routing and navigation throughout the app for a smooth user experience.
 -   **URL Page Mapping**:  
     Define and document URL paths for all app pages, including login, home, journal, and others.
 
-### **Progressive Web App (PWA)**
+## **Progressive Web App (PWA)**
 
 -   **PWA Integration**:  
     Ensure the app meets the requirements of a **Progressive Web App (PWA)**, including offline capabilities, push notifications, and the ability to install the app on a user’s device.
 
-### **Branding & Assets**
+## **Branding & Assets**
 
 -   **Asset Sourcing**:  
     Identify and compile all required assets, including images, icons, and logos, ensuring they align with the app’s branding.
 
-### **CI/CD & Infrastructure**
+## **CI/CD & Infrastructure**
 
 -   **Next.js Template Setup**:  
     Establish a Next.js template to streamline future development efforts.
