@@ -9,6 +9,8 @@ General architecture:
 
 ## Architecture
 
+![alt text](architecture.png)
+
 ### Definition
 
 The architecture of the app follows a cloud-based, scalable structure that ensures seamless multiplatform support across web and mobile devices. Below is an overview of the architecture and its key components:
