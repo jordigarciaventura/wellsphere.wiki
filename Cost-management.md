@@ -1,13 +1,3 @@
-## Project Cost Management:
-
--   Identify all resources that your project will need to execute properly.
--   How many months/years will take to finish the project? Justify your decision.
--   Quantify and qualify all costs related in the project resources.
--   Draw all tasks, subtasks, and resources in a Gantt chart. How many tasks/goals are achieved at this Sprint 1? Justify it.
--   Which are the costs at this stage (Sprint 1)?
-
----
-
 ### Human Resources:
 
 The development team consists of **5 junior developers**, each responsible for critical components of the system’s architecture, including front-end development, back-end services, and API integrations. Their collaboration is essential for ensuring cohesive and efficient functionality across all modules of the system.
@@ -39,8 +29,7 @@ Average time per sprint = (29 (estimated hours) + 23 (real hours)) / 2 = 26 hour
 
 However, since we have **twice as much time available** for the remaining 2 sprints, each of these sprints will now have **52 hours** allocated. This is calculated as:
 
-Time for each of the next 2 sprints = 26 hours * 2 = 52 hours
-
+Time for each of the next 2 sprints = 26 hours \* 2 = 52 hours
 
 ### Justification:
 
@@ -56,8 +45,7 @@ According to **[Talent.com](https://es.talent.com/salary?job=programador+junior#
 
 In Sprint 1, **23 hours** were worked, which leads to the following cost calculation:
 
-Real Cost of Sprint 1 = 23 hours * 10.77 euros/hour = 247.71 euros
-
+Real Cost of Sprint 1 = 23 hours \* 10.77 euros/hour = 247.71 euros
 
 Thus, the total real cost for **Sprint 1** amounts to **247.71 euros**, which covers only the developer salaries.
 
@@ -65,20 +53,20 @@ Thus, the total real cost for **Sprint 1** amounts to **247.71 euros**, which co
 
 If paid tools had been used during Sprint 1, the estimated cost would have included the following:
 
-- **Vercel**: The starting plan for Vercel is **$20/month**.
-- **Neon Postgres**: The starting plan for Neon Postgres is **$19/month**.
-- **ChatGPT-4**: Although we are not currently using the OpenAI API, we estimate that in production, we would incur an additional cost for ChatGPT-4. Based on a scenario where 100 users interact with ChatGPT, each generating an average of 31,500 words per month, the total usage would result in approximately **3.9 million tokens**. With a rate of **$1.25 per 1 million tokens**, this would lead to an additional cost of approximately **$4.92 per month**.
+-   **Vercel**: The starting plan for Vercel is **$20/month**.
+-   **Neon Postgres**: The starting plan for Neon Postgres is **$19/month**.
+-   **ChatGPT-4**: Although we are not currently using the OpenAI API, we estimate that in production, we would incur an additional cost for ChatGPT-4. Based on a scenario where 100 users interact with ChatGPT, each generating an average of 31,500 words per month, the total usage would result in approximately **3.9 million tokens**. With a rate of **$1.25 per 1 million tokens**, this would lead to an additional cost of approximately **$4.92 per month**.
 
 Thus, the total estimated cost with paid tools would be calculated as:
 
-Estimated Cost of Sprint 1 = 23 hours * 10.77 euros/hour + $20 (Vercel) + $19 (Neon) + $4.92 (ChatGPT-4)
+Estimated Cost of Sprint 1 = 23 hours \* 10.77 euros/hour + $20 (Vercel) + $19 (Neon) + $4.92 (ChatGPT-4)
 
 Converting the dollar amounts to euros (assuming 1 USD = 0.94 EUR for approximation):
 
-$20 * 0.94 = 18.80 euros $19 * 0.94 = 17.86 euros $4.92 * 0.94 = 4.63 euros
+$20 _ 0.94 = 18.80 euros $19 _ 0.94 = 17.86 euros $4.92 \* 0.94 = 4.63 euros
 
 Therefore, the estimated cost with paid tools would be:
-Estimated Cost of Sprint 1 = 23 * 10.77 + 18.80 + 17.86 + 4.63 = 247.71 + 18.80 + 17.86 + 4.63 = 289.00 euros
+Estimated Cost of Sprint 1 = 23 \* 10.77 + 18.80 + 17.86 + 4.63 = 247.71 + 18.80 + 17.86 + 4.63 = 289.00 euros
 
 Thus, the total estimated cost for **Sprint 1**, if paid tools had been used, would have been approximately **289.00 euros**.
 
@@ -86,12 +74,11 @@ Thus, the total estimated cost for **Sprint 1**, if paid tools had been used, wo
 
 For the next two sprints, each with **52 hours** of work, we will calculate the cost based only on the hourly rate of the developers, as done for Sprint 1. Using the rate of **10.77 euros/hour**, the projected cost is:
 
-Cost per sprint = 52 hours * 10.77 euros/hour = 560.04 euros
+Cost per sprint = 52 hours \* 10.77 euros/hour = 560.04 euros
 
 For two sprints, the total cost would be:
 
-Total cost for next 2 sprints = 560.04 euros/sprint * 2 sprints = 1,120.08 euros
-
+Total cost for next 2 sprints = 560.04 euros/sprint \* 2 sprints = 1,120.08 euros
 
 Thus, the projected cost for the next two sprints, considering only developer salaries, would be **1,120.08 euros**.
 
@@ -99,17 +86,17 @@ Thus, the projected cost for the next two sprints, considering only developer sa
 
 If we also include the cost of the paid tools for the next two sprints, the estimated cost would include the following:
 
-- **Vercel**: $20/month = 18.80 euros (per sprint).
-- **Neon Postgres**: $19/month = 17.86 euros (per sprint).
-- **ChatGPT-4**: $4.92/month = 4.63 euros (per sprint).
+-   **Vercel**: $20/month = 18.80 euros (per sprint).
+-   **Neon Postgres**: $19/month = 17.86 euros (per sprint).
+-   **ChatGPT-4**: $4.92/month = 4.63 euros (per sprint).
 
 Now, we add these tool costs to the developer salary for each sprint:
 
-Cost per sprint (with paid tools) = 52 hours * 10.77 euros/hour + 18.80 euros (Vercel) + 17.86 euros (Neon) + 4.63 euros (ChatGPT-4) = 560.04 + 18.80 + 17.86 + 4.63 = 601.33 euros per sprint
+Cost per sprint (with paid tools) = 52 hours \* 10.77 euros/hour + 18.80 euros (Vercel) + 17.86 euros (Neon) + 4.63 euros (ChatGPT-4) = 560.04 + 18.80 + 17.86 + 4.63 = 601.33 euros per sprint
 
 For two sprints, the total cost would be:
 
-Total cost for next 2 sprints (with paid tools) = 601.33 euros/sprint * 2 sprints = 1,202.66 euros
+Total cost for next 2 sprints (with paid tools) = 601.33 euros/sprint \* 2 sprints = 1,202.66 euros
 
 Thus, the projected cost for the next two sprints, including developer salaries and paid tools, would be **1,202.66 euros**.
 
@@ -117,9 +104,9 @@ Thus, the projected cost for the next two sprints, including developer salaries 
 
 During **Sprint 1**, the team focused on establishing the essential foundation for the application. A total of **38 tasks** were completed, which formed the core of the project. Key achievements include:
 
-- **Creation of the database**: The database structure was designed and implemented, providing the necessary backend to store and manage data.
-- **Majority of Figma designs**: The team developed most of the Figma designs for the application, setting a clear path for future development.
-- **Front-end development for essential pages**: The front-end for the most crucial pages was built, ensuring that the core functionality of the application is operational.
+-   **Creation of the database**: The database structure was designed and implemented, providing the necessary backend to store and manage data.
+-   **Majority of Figma designs**: The team developed most of the Figma designs for the application, setting a clear path for future development.
+-   **Front-end development for essential pages**: The front-end for the most crucial pages was built, ensuring that the core functionality of the application is operational.
 
 Although Sprint 1 was relatively shorter, it was highly focused on delivering the essential components required for the functioning of the application.
 
