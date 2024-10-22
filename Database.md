@@ -1,10 +1,3 @@
-Database model:
-- Definition (for example: relational diagram)
-- Explanation
-- Decisions taken
-- Indicator related to evolution between Sprints. Concretely, if there is some change, for example new requirements or modification inside an existing one, it should be specified.
----
-
 For the database, we decided to use PostgreSQL. Not only is PSQL one of the most popular relational databases, but it also offers a robust set of features that ensure reliability, performance, and scalability.
 
 To ease the database interactions, we use Drizzle ORM. This lightweight ORM simplifies database management by offering a type-safe interface, which helps prevent errors during development. Drizzle’s focus on simplicity allows us to write efficient queries while maintaining a clean and readable code. Lastly, Drizzle’s ability to handle migrations easily enhances our development workflow.
@@ -18,4 +11,3 @@ Lastly, some of the tables are created to interact with NextAuth.js. Which is ou
 The following image is a UML representation of the database:
 
 ![dbschema drawio (2)](https://github.com/user-attachments/assets/462b32bc-0e91-401e-ac52-0a7a6700b670)
-
