@@ -1,8 +1,3 @@
-Web application (admin part). Main screens:
-- Relations
-- Decisions taken
----
-
 The decision to integrate a progressive web application (PWA) into a health improvement-focused website, rather than leaving it as a traditional website only, adds significance for the user experience and functionality, especially in the context of relationships. One of the main benefits of PWAs is that they enhance the relationship between the platform and its users by offering a more engaging, app-like experience. PWAs provide offline access, push notifications and accelerated downloads, allowing users to maintain constant engagement with the platform. This level of engagement is especially important when users are tracking their progress across the six dimensions of health - intellectual, occupational, spiritual, social, emotional and physical.
 
 Users can continue to track their exercise, keep an emotional diary or engage in spiritual practices even in places with poor internet connections. This reduces barriers to regular use and promotes a deeper connection to better health. Push notifications allow the creation of personalized reminders to help users focus on their goals, whether it's a notification to engage in mental exercise for intellectual health or a reminder to meditate for spiritual balance. These features create a continuous connection between the user and their health journey, something that is difficult to achieve on a traditional website without constant internet access.
