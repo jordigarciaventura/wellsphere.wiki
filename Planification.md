@@ -1,13 +1,3 @@
-Planification for current Sprint:
-
--   Sprint backlog tasks
--   Dedication time to each one (an estimation)
--   Indicator related to evolution between Sprints. Concretely, if there is some change it should be specified.
-
----
-
-## Planification
-
 For our project, we follow an agile Scrum methodology to ensure a structured yet flexible approach to development. The Scrum framework helps us manage the complexity of the project by breaking it down into manageable sprints, lasting 4 weeks (except the first one that was 2 effective weeks). Each sprint focuses on delivering incremental features or improvements, ensuring continuous progress and allowing us to adapt to changes based on feedback or evolving priorities.
 
 In addition to our daily interactions, we scheduled a weekly meeting every Sunday. This was a crucial time for us to dive deeper into our project, review our progress in detail, and plan for the upcoming week. These weekly sessions fostered a space for in-depth discussions, allowing us to address any roadblocks and refine our strategies.
