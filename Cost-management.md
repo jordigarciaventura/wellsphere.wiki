@@ -112,3 +112,14 @@ For two sprints, the total cost would be:
 Total cost for next 2 sprints (with paid tools) = 601.33 euros/sprint * 2 sprints = 1,202.66 euros
 
 Thus, the projected cost for the next two sprints, including developer salaries and paid tools, would be **1,202.66 euros**.
+
+### Sprint 1 Achievements:
+
+During **Sprint 1**, the team focused on establishing the essential foundation for the application. A total of **38 tasks** were completed, which formed the core of the project. Key achievements include:
+
+- **Creation of the database**: The database structure was designed and implemented, providing the necessary backend to store and manage data.
+- **Majority of Figma designs**: The team developed most of the Figma designs for the application, setting a clear path for future development.
+- **Front-end development for essential pages**: The front-end for the most crucial pages was built, ensuring that the core functionality of the application is operational.
+
+Although Sprint 1 was relatively shorter, it was highly focused on delivering the essential components required for the functioning of the application.
+
