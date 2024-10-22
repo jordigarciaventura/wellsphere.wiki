@@ -1,3 +1,6 @@
+**Live app link**
+https://wellsphere.vercel.app/
+
 # **Requirements**
 
 ### **Code Quality & Analysis**
