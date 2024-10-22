@@ -1,13 +1,3 @@
-Main use cases:
-
--   List
--   Reason to be essential
--   Indicator related to evolution between Sprints. Concretely, if there is some change it should be specified.
-
----
-
-## Main Use Cases
-
 ### Personal Assistant
 
 Provides personalized guidance and motivation, helping users manage their wellness, tasks, and mood.
