@@ -7,8 +7,8 @@
     -   [Backlog](https://github.com/jordigarciaventura/wellsphere/wiki/backlog)
     -   [Issues](https://github.com/jordigarciaventura/wellsphere/wiki/issues)
     -   [Meetings](https://github.com/jordigarciaventura/wellsphere/wiki/meetings)
-    -   [Sprint Retrospectives](https://github.com/jordigarciaventura/wellsphere/wiki/meetings/Sprint-retrospectives)
-    -   [Sprint Reviews](https://github.com/jordigarciaventura/wellsphere/wiki/meetings/Sprint-reviews)
+    -   [Sprint Retrospectives](https://github.com/jordigarciaventura/wellsphere/wiki/Sprint-retrospectives)
+    -   [Sprint Reviews](https://github.com/jordigarciaventura/wellsphere/wiki/Sprint-reviews)
 
 -   [Sprint 1](https://github.com/jordigarciaventura/wellsphere/wiki/Sprint-1)
 
