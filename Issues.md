@@ -47,7 +47,7 @@ Create a technical document (PDF) to show the state of the project at the end of
     -   [ ] Compare the evolution Sprint 1 vs Sprint 2 related with different resources, costs and time period. Explain it.
     -   [ ] Explain and justify which kind of revenue/income you expect for this project.
 
-## Acceptance Criteria
+## Additional Information
 
 -   The document should be well structured and easy to read.
 -   It should contain all the information requested in the tasks.
@@ -84,7 +84,7 @@ Create a presentation (slides) to show the state of the project at the end of Sp
 -   [ ] Create the slides
 -   [ ] Assign the slides to each participant
 
-## Acceptance Criteria
+## Additional Information
 
 -   The template should be aligned with the technical document.
 -   Avoid adding text to the slides, use bullet points and images.
@@ -117,7 +117,7 @@ Migrate the MaterialUI components to shadcn. MaterialUI is a great library but i
 -   [ ] Replace components
 -   [ ] Update the dark/light theme
 
-## Acceptance Criteria
+## Additional Information
 
 -   When running `npm run build` the app should compile without errors.
 -   The app should look the same as before but with the new components.
@@ -145,7 +145,7 @@ Install and integrate React Hook Form to manage the forms in the app. This libra
 -   [ ] Install React Hook Form
 -   [ ] Replace the current forms with React Hook Form
 
-## Acceptance Criteria
+## Additional Information
 
 -   The forms should work as before but using React Hook Form.
 -   The validation and error messages should be internationalized.
@@ -173,7 +173,7 @@ Create a rich text editor for the journal page. The user should be able to write
 -   [ ] Install a rich text editor library.
 -   [ ] Integrate the library in the journal page.
 
-## Acceptance Criteria
+## Additional Information
 
 -   The user should be able to write formatted text in the journal page.
 -   The text can be saved in the database.
@@ -203,7 +203,7 @@ Redesign the insights route to match the new design of the app, improve it and m
 -   [ ] Specify how to show the data.
 -   [ ] Create the new design for desktop.
 
-## Acceptance Criteria
+## Additional Information
 
 -   The charts should be easy to read and understand.
 -   The data should be meaningful and useful for the user.
@@ -235,7 +235,7 @@ Improve the current tasks route design and add the desktop version.
 -   [ ] Create the new design for desktop.
 -   [ ] Show habits in a different section.
 
-## Acceptance Criteria
+## Additional Information
 
 -   The design should match the rest of the app.
 -   The mobile and desktop versions should be consistent.
@@ -265,7 +265,7 @@ Improve the current new task route design and add the desktop version.
 -   [ ] Add recurrence button (see Google Calendar for inspiration).
 -   [ ] Create the new design for desktop.
 
-## Acceptance Criteria
+## Additional Information
 
 -   The design should match the rest of the app.
 -   The mobile and desktop versions should be consistent.
@@ -297,7 +297,7 @@ Create a design for the task route, for mobile and desktop.
 -   [ ] Show the recurrence of the task.
 -   [ ] Show the reminders of the task.
 
-## Acceptance Criteria
+## Additional Information
 
 -   The design should match the rest of the app.
 -   The mobile and desktop versions should be consistent.
@@ -328,7 +328,7 @@ Improve the current journal route design and add the desktop version.
 -   [ ] Show the answers of the questionnaire in the journal.
 -   [ ] Create the new design for desktop.
 
-## Acceptance Criteria
+## Additional Information
 
 -   The design should match the rest of the app.
 -   The mobile and desktop versions should be consistent.
@@ -356,7 +356,7 @@ Improve the current login route design and add the desktop version.
 -   [ ] Add a button for login with GitHub.
 -   [ ] Create the new design for desktop.
 
-## Acceptance Criteria
+## Additional Information
 
 -   The design should match the rest of the app.
 -   The mobile and desktop versions should be consistent.
@@ -384,7 +384,7 @@ Improve the current signup route design and add the desktop version.
 -   [ ] Add a button for signup with GitHub.
 -   [ ] Create the new design for desktop.
 
-## Acceptance Criteria
+## Additional Information
 
 -   The design should match the rest of the app.
 -   The mobile and desktop versions should be consistent.
@@ -413,7 +413,7 @@ Improve the PWA manifest to make the installation process more user-friendly.
 -   [ ] Modify the color of the top bar to match the main primary color of the app.
 -   [ ] Add multiple languages.
 
-## Acceptance Criteria
+## Additional Information
 
 -   Get a good score on Lighthouse.
 -   Get a good score on PWA Builder.
@@ -449,7 +449,7 @@ Add the possibility to login with Google in the app.
 -   [ ] Add login with Google button.
 -   [ ] Add sign up with Google button.
 
-## Acceptance Criteria
+## Additional Information
 
 -   The user should be able to login with Google.
 -   The user should be able to sign up with Google.
@@ -477,7 +477,7 @@ Get access to a free AI API to use in the app.
 -   [ ] Access to an Embedding API.
 -   [ ] Access to a Speech to text API.
 
-## Acceptance Criteria
+## Additional Information
 
 -   The APIs should be free.
 -   The free tier should be enough for the app.
@@ -514,7 +514,7 @@ Implement the tasks route.
 -   [ ] Delete tasks.
 -   [ ] Go to task route when clicking on a task.
 
-## Acceptance Criteria
+## Additional Information
 
 -   When running `npm run build` the app should compile without errors.
 -   The design should match the Figma design.
