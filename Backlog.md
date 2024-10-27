@@ -2,7 +2,7 @@
 
 ### Sprint 1
 
-#### Week 1
+#### Week 1 (Oct 07 - Oct 13)
 
 Tasks:
 
@@ -35,7 +35,7 @@ Tasks:
 -   Sign up design
 -   Look for asset sources
 
-#### Week 2
+#### Week 2 (Oct 14 - Oct 20)
 
 Tasks:
 
@@ -56,7 +56,7 @@ Tasks:
 
 ### Sprint 2
 
-#### Week 3
+#### Week 3 (Oct 21 - Oct 27)
 
 All:
 
@@ -67,7 +67,7 @@ All:
 -   Sprint 2 - PDF
 -   Sprint 2 - Slides
 
-#### Week 4
+#### Week 4 (Oct 28 - Nov 03)
 
 Jordi:
 
@@ -95,8 +95,9 @@ Alex:
 Oriol:
 
 -   Login with Google
+-   Get AI free API access
 
-#### Week 5
+#### Week 5 (Nov 04 - Nov 10)
 
 Jordi:
 
@@ -126,9 +127,8 @@ Alex:
 Oriol:
 
 -   Login with email
--   Get AI free API access
 
-#### Week 6
+#### Week 6 (Nov 11 - Nov 17)
 
 Jordi:
 
@@ -166,7 +166,7 @@ Tasks:
 -   Email notifications
 -   Pricing model and quota management
 
-#### Week 7
+#### Week 7 (Nov 18 - Nov 24)
 
 Jordi
 
@@ -178,7 +178,7 @@ Raphael
 
 Hania
 
-#### Week 8
+#### Week 8 (Nov 25 - Dec 01)
 
 Jordi
 
@@ -190,7 +190,7 @@ Raphael
 
 Hania
 
-#### Week 9
+#### Week 9 (Dec 02 - Dec 08)
 
 Jordi
 
@@ -202,7 +202,7 @@ Raphael
 
 Hania
 
-#### Week 10
+#### Week 10 (Dec 09 - Dec 15)
 
 Jordi
 
