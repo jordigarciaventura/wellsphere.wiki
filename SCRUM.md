@@ -1,3 +1,5 @@
+## Table of contents
+
     -   [Roles](https://github.com/jordigarciaventura/wellsphere/wiki/roles)
     -   [Features](https://github.com/jordigarciaventura/wellsphere/wiki/features)
     -   [Backlog](https://github.com/jordigarciaventura/wellsphere/wiki/backlog)
