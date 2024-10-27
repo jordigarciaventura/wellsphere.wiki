@@ -5,5 +5,5 @@
 -   [Backlog](https://github.com/jordigarciaventura/wellsphere/wiki/backlog)
 -   [Issues](https://github.com/jordigarciaventura/wellsphere/wiki/issues)
 -   [Meetings](https://github.com/jordigarciaventura/wellsphere/wiki/meetings)
--   [Sprint Retrospectives](https://github.com/jordigarciaventura/wellsphere/wiki/meetings/sprint-retrospectives)
--   [Sprint Reviews](https://github.com/jordigarciaventura/wellsphere/wiki/meetings/sprint-reviews)
+-   [Sprint Retrospectives](https://github.com/jordigarciaventura/wellsphere/wiki/meetings/Sprint-retrospectives)
+-   [Sprint Reviews](https://github.com/jordigarciaventura/wellsphere/wiki/meetings/Sprint-reviews)
