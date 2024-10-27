@@ -1,6 +1,6 @@
 -   [Home](https://github.com/jordigarciaventura/wellsphere/wiki)
 
--   [Scrum](https://github.com/jordigarciaventura/wellsphere/wiki/Scrum)
+-   [SCRUM](https://github.com/jordigarciaventura/wellsphere/wiki/Scrum)
 
     -   [Roles](https://github.com/jordigarciaventura/wellsphere/wiki/roles)
     -   [Features](https://github.com/jordigarciaventura/wellsphere/wiki/features)
