@@ -1,4 +1,4 @@
-## Index
+## Table of contents
 
 -   [Planification](https://github.com/jordigarciaventura/wellsphere/wiki/Planification)
 -   [Use cases](https://github.com/jordigarciaventura/wellsphere/wiki/Use-cases)
