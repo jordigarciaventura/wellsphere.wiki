@@ -2,6 +2,10 @@
 
 ## Daily meetings
 
+28.10.2024 - Scrum Master verified the tasks for the coming week for the developers and ensured the Github project is filled out according to the SCRUM format.
+
+29.10.2024 - Notified the professor of our goals for this sprint. Scrum master ensured everyone is on task, aid offered if needed.
+
 ## Weekly meetings
 
 ### Week Oct 21 - Oct 27
