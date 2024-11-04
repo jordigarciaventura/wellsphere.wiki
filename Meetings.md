@@ -20,7 +20,9 @@
 
 ### Week Oct 28 - Nov 3
 
-### Week Nov 4 - Nov 10
+### Week Nov 4 - Nov 10 (In person)
+
+**Hania** Finished settings route design, questionnaire route design, journal route redesign, signup route redesign, welcome route redesign, login route redesign, journal page, tutorial page, home page, tutorial route redesign, login an sign up layout design (react), welcome page, Figma design-sign up page, Figma design-login page, researched her assets (illustrations) and completed the tasks page. No unbearable barriers were met. All tasks completed on time. Will be working on implementing these designs of pages into the website itself.
 
 ### Week Nov 11 - Nov 17
 
