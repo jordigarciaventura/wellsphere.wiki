@@ -26,6 +26,8 @@
 
 
 **Jordi** Task from last week. ...
+
+**Oriol** Adding tasks, database
 ### Week Nov 11 - Nov 17
 
 ### Week Nov 18 - Nov 24
