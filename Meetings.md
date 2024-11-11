@@ -77,13 +77,7 @@ Questions?
 
 **Alex**
 
-Have you achieved what you were planning to do last week?
-
-If not, what challenges did you have?
-
-What tasks for this week?
-
-Questions?
+I have achieved almost everything that I was planning to do for the previous week. The only option missed for that week was to add translations for the PWA manifest menu. The traditional method requires sophisticated coding, however a new method allows this option to be complete much quicker, and I decided to wait for my teammate to demonstrate the new innovative method for this feature rather than spending many hours on this special option. Other than that, all of the planned tasks were completed, together with the meetings, however it has been decided that we no longer would do daily meeting every single day as it distracts team members from performing their tasks and takes up valuable class time. We still will remain in having "every-other-day meetings" on randomly chosen dates, a big weekly meeting on Mondays (in person) and if necessary on Sundays, to recap the past week, as well as potentially plan ahead for Monday's in-class session.
 
 ### Week Nov 18 - Nov 24
 
