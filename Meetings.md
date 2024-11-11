@@ -37,13 +37,53 @@
 
 **Hania** 
 
+Have you achieved what you were planning to do last week?
+
+If not, what challenges did you have?
+
+What tasks for this week?
+
+Questions?
+
 **Jordi**
+
+Have you achieved what you were planning to do last week?
+
+If not, what challenges did you have?
+
+What tasks for this week?
+
+Questions?
 
 **Oriol**
 
+Have you achieved what you were planning to do last week?
+
+If not, what challenges did you have?
+
+What tasks for this week?
+
+Questions?
+
 **Raphael**
 
+Have you achieved what you were planning to do last week?
+
+If not, what challenges did you have?
+
+What tasks for this week?
+
+Questions?
+
 **Alex**
+
+Have you achieved what you were planning to do last week?
+
+If not, what challenges did you have?
+
+What tasks for this week?
+
+Questions?
 
 ### Week Nov 18 - Nov 24
 
