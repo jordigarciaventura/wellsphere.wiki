@@ -49,6 +49,7 @@ Questions?
 
 Have you achieved what you were planning to do last week?
 
+
 If not, what challenges did you have?
 
 What tasks for this week?
@@ -58,6 +59,7 @@ Questions?
 **Oriol**
 
 Have you achieved what you were planning to do last week?
+
 
 If not, what challenges did you have?
 
