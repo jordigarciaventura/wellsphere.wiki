@@ -37,45 +37,19 @@
 
 **Hania** 
 
-Have you achieved what you were planning to do last week?
-
-If not, what challenges did you have?
-
-What tasks for this week?
-
-Questions?
+Achieved everything, however had several issues in terms of time management. Therefore, some of the tasks moved over onto the next week. Hania mostly focused on the redesign of the different pages as we have decided to migrate the library and the components look different as to those made in figma for the first sprint. The components were redesigned and turned into code.
 
 **Jordi**
 
-Have you achieved what you were planning to do last week?
-
-
-If not, what challenges did you have?
-
-What tasks for this week?
-
-Questions?
+Jordi has done the most amount of work. Almost all of the pages that were redesigned by Raphael and Hania on Figma, he had to turn them into code and make them functional. This took a lot of time and required a lot of focus. Regardless of that, Jordi still assisted everyone in the group as someone with the most knowledge. All of the pages' design was completed, however only a couple of the pages were carried over to the beginning of the next week as the relations and backend of each variable took a big chunk of time to complete.
 
 **Oriol**
 
-Have you achieved what you were planning to do last week?
-
-
-If not, what challenges did you have?
-
-What tasks for this week?
-
-Questions?
+As the product owner, Oriol has focused on creating the tasks, as well as ensuring that each team member understands what their task is and whether they require changing. Other than this, Oriol focused on the login with Google, as this is a very modern feature on many websites nowadays. It can be the turning point at the barrier of whether the user decides to stay or they leave after encountering the login page. For the final task, he restricted access to routes. No questions and no challenges were encountered.
 
 **Raphael**
 
-Have you achieved what you were planning to do last week?
-
-If not, what challenges did you have?
-
-What tasks for this week?
-
-Questions?
+Raphael focused mostly on the redesigning of all the pages on Figma together with Hania. There was a lot of work, therefore both of them were working on this at a rapid pace so the pages could be passed onwards to Jordi and we would have enough time to finish for this sprint. Unfortunately the decision of choosing the incorrect library at first did cost us a lot of time. He also assisted Jordi with implementing some of the pages. Some clarifications were made in terms of what parts of the task he should focus on.
 
 **Alex**
 
