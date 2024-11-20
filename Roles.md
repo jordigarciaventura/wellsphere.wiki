@@ -24,8 +24,9 @@
 
 ## Sprint 3
 
--   Alex: Product Owner
--   Raphael: Scrum Master
+-   Oriol: Scrum Master
+-   Raphael: Product Owner
+-   Alex: Developer
 -   Jordi: Developer
 -   Hania: Developer
--   Oriol: Developer
+
