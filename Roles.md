@@ -30,3 +30,10 @@
 -   Jordi: Developer
 -   Hania: Developer
 
+## Last sprint
+
+-   Oriol: Developer
+-   Raphael: Scrum Master
+-   Alex: Product Owner
+-   Jordi: Developer
+-   Hania: Developer
